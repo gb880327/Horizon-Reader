@@ -1,0 +1,6 @@
+{
+  "name": "Horizon Reader",
+  "description": "An editorial news briefing reader and archive manager for Horizon Markdown summaries, configured via environment variable.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
